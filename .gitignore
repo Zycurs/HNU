@@ -1,0 +1,46 @@
+# Quartus 编译中间文件
+db/
+incremental_db/
+greybox_tmp/
+tmp_output/
+
+# Quartus 生成报告
+*.rpt
+*.summary
+*.htm
+*.html
+*.qmsg
+*.done
+*.pin
+*.tan.rpt
+*.tan.summary
+
+# Quartus 数据库文件
+*.cdb
+*.hdb
+*.rdb
+*.tdb
+*.ddb
+*.logdb
+*.db_info
+*.hier_info
+*.syn_hier_info
+*.hif
+*.sci
+*.tmw_info
+
+# Quartus 仿真文件
+*.sim.*
+
+# Quartus 其他临时文件
+*.qws
+*.kpt
+*.rvd
+*.eds_overflow
+*.cnf.cdb
+*.cnf.hdb
+
+# Windows 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini

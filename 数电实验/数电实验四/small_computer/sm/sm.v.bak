@@ -1,0 +1,8 @@
+module sm (
+    input      sm_en, clk,
+    output reg sm
+);
+    always @(negedge clk) begin
+        sm <= sm ^ sm_en; // sm_en为1则翻转，为0则保持
+    end
+endmodule
